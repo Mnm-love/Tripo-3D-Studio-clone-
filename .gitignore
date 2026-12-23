@@ -1,0 +1,18 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+backend/outputs/*.glb
+backend/outputs/input_*
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.env
+.env.local
+
+# OS & Editors
+.DS_Store
+Thumbs.db
