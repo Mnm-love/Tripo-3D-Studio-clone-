@@ -24,10 +24,16 @@ tripo-clone/
 ```bash
 cd backend
 python -m venv venv
-.\venv\Scripts\activate
+# Windows:
+# .\venv\Scripts\activate
+# Linux/macOS:
+source venv/bin/activate
 pip install -r requirements.txt
 python -m uvicorn main:app --reload
 ```
+
+Set `ENABLE_REMBG=true` to enable automatic background removal. The image and text
+pipelines work without it and use a local `trimesh` heightmap or primitive fallback.
 
 ### 2. Frontend (Next.js)
 ```bash
