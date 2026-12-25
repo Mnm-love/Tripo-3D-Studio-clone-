@@ -1,9 +1,5 @@
 # Tripo 3D Studio Clone
 
-## Live Demo
-
-[View the live demo](https://mnm-love.github.io/Tripo-3D-Studio-clone-/)
-
 An open-source, full-stack AI 3D model generator and WebGL studio built with **FastAPI**, **React Three Fiber**, and **Next.js**. Generate 360° 3D .glb meshes from text prompts or 2D images with automatic background removal.
 
 ## Features
